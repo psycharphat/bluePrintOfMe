@@ -12,7 +12,7 @@ Whakapapa ;
     > he took over after 13 and lived in Auckland with me until 18.
 
 
-Best out of me ; 
+Best out of me ;
 - often mental breaks 
     > this can include stepping out of the class for a moment of time alone.
 - i also like to have a drink with me, though this part is optional.
@@ -21,3 +21,4 @@ Best out of me ;
     > leave me alone, though be sure to check in every now and then...(please)
 - please please please correct me if i get something wrong!!!!!!!!!!
     > you don't have to sugarcoat it, i'll understand. ^_^
+
